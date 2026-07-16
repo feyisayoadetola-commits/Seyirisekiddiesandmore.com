@@ -1,0 +1,375 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    margin:0;
+    padding:0;
+    background:#f8f9fc;
+    color:#333;
+    overflow-x:hidden;
+}
+
+header{
+    background:#ff6b6b;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+nav{
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:600px;
+    margin:auto;
+    margin-bottom:30px;
+    line-height:1.7;
+}
+
+.button{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    padding:14px 28px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+    padding:40px 20px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    font-size:40px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    font-size:18px;
+    margin-top:15px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+footer p{
+    margin:10px 0;
+}
+.hero-image{
+    width:100%;
+    max-width:900px;
+    border-radius:20px;
+    margin-bottom:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+.about{
+    background:white;
+    margin:40px 20px;
+    padding:40px 25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.about h2{
+    color:#ff6b6b;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.about p{
+  nav{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+    line-height:1.8;
+    font-size:17px;
+    color:#555;
+}
+.search-box{
+display:flex;
+padding:20px;
+gap:10px;
+background:#fff;
+}
+
+.search-box input{
+flex:1;
+padding:14px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:16px;
+}
+
+.search-box button{
+background:#f68b1e;
+color:white;
+border:none;
+padding:14px 20px;
+border-radius:8px;
+font-weight:bold;
+}
+.hero {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+    display: block;
+    margin: 20px auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff6b81;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+.hero {
+    background: linear-gradient(135deg, #ff69b4, #ffb6c1);
+    text-align: center;
+    padding: 80px 20px;
+    color: white;
+}
+
+.profile-pic {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: white;
+    color: #ff4081;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+.products {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.product-card {
+    width: 280px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+    /* 1. COMPLETELY HIDE THE GIGANTIC BANNER IMAGE AT THE TOP */
+/* This targets the giant image on the main body page and hides it */
+body > img, 
+header > img, 
+main > img {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* 2. KEEP THE PRODUCT IMAGES SAFE AND PERFECTLY VISIBLE */
+/* This forces the images inside your product grid to stay visible */
+.product-card img, 
+.product img {
+  display: block !important;
+  visibility: visible !important;
+  width: 100% !important;
+  height: 200px !important; /* Keeps it perfectly sized inside the card */
+  object-fit: cover !important;
+}
+
+}
+/* Container for the products */
+.products {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #f9f9f9; /* Soft background to make white cards pop */
+}
+
+/* 
+   THE GRID: This makes cards sit side-by-side on larger screens, 
+   but beautifully responsive on your mobile view!
+*/
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* individual Product Cards (Matches HTML class exactly) */
+.product-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect to make it feel premium */
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Product Card Images */
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Product Titles & Text Styling */
+.product-card h3 {
+  margin: 15px 0 8px 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.product-card p {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 10px;
+}
+/* Makes the giant top image look like a neat banner */
+.hero-banner {
+  width: 100%;
+  height: 250px;       /* This limits the height so it isn't gigantic! */
+  object-fit: cover;   /* This crops the image nicely without squeezing it */
+  object-position: center; /* Centers the crop so the jacket stays visible */
+  display: block;
+}
+/* 1. HIDE THE GIGANTIC IMAGE INSTANTLY (No HTML editing needed!) */
+/* This targets the very first image at the top of your page and makes it disappear */
+body > img:first-of-type, 
+header img:first-of-type,
+.hero-banner {
+  display: none !important;
+}
+
+/* 2. STOP THE PAGE FROM SHIFTING / WOBBLING SIDEWAYS */
+/* This forces everything to stay perfectly inside your phone's screen width */
+html, body {
+  width: 100%;
+  overflow-x: hidden; /* Blocks annoying horizontal scrolling */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+.whatsapp-btn {
+  display: inline-block;
+  background-color: #25D366;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1ebc59;
+}
+.insta-link {
+  color: #E1306C;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.insta-link:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #FFD6E8;
+}
+
+footer, footer p, footer a {
+  color: #333;
+}
+
